@@ -28,6 +28,12 @@ go.work.sum
 
 # env file
 .env
+AGENTS.md
+ARCHITECTURE.md
+DECISIONS.md
+FACEIT_API.md
+PROGRESS.md
+ROADMAP.md
 
 # Editor/IDE
 # .idea/
